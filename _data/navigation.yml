@@ -49,6 +49,8 @@ index:
         url: /projects/home-automation/
       - title: "Home Network"
         url: /projects/home-network/
+      - title: "Home Assistant wall panel"
+        url: /projects/home-automation/wall-panel/
       - title: "To-Do List"
         url: /to-do-list/
 
@@ -56,6 +58,8 @@ index:
     children:
       - title: "Welcome to my new site"
         url: /2025/10/08/welcome.html
+      - title: "My living room now has a wall panel"
+        url: /2026/10/18/home-assistant-wall-panel.html
 
   - title: Hobbies
     children:
