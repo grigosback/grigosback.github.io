@@ -3,6 +3,8 @@ layout: single
 title: "About myself"
 permalink: /about/
 mathjax: true
+toc: true
+toc_sticky: true
 gallery:
   - url: /assets/images/about/linkedin_chatgpt_0.webp
     image_path: /assets/images/about/linkedin_chatgpt_0.webp

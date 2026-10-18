@@ -2,6 +2,10 @@
 layout: single
 title: "Instituto Balseiro"
 permalink: /balseiro/
+toc: true
+toc_sticky: true
+toc_label: "Índice"
+classes: toc-shallow
 gallery_0:
   - url: /assets/images/balseiro/3E1.webp
     image_path: /assets/images/balseiro/3E1.webp
