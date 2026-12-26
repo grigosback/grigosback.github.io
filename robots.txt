@@ -3,7 +3,6 @@ layout: null
 sitemap: false
 ---
 User-agent: *
-Disallow: /assets/
 Disallow: /node_modules/
 Disallow: /vendor/
 Allow: /
