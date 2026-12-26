@@ -14,6 +14,7 @@ defaults:
       path: ""
       type: posts
     values:
+      breadcrumbs: false # the /year/month/day/ crumbs would link to pages that do not exist
       author_profile: true
       mathjax: true
       comments: true
@@ -48,7 +49,7 @@ header:
 author:
   name: "Lucas Grigolato"
   avatar: "/assets/images/profile.webp"
-  bio: "Telecommunications Enginner / Digital Design & Embedded Engineer / Amateur Musician"
+  bio: "Telecommunications Engineer / Digital Design & Embedded Engineer / Amateur Musician"
   location: "Noord Brabant, The Netherlands"
   links:
     - label: "GitHub"

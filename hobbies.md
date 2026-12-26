@@ -47,7 +47,7 @@ After graduating from university, I used one of my first salaries to buy my firs
 
 {% include figure image_path="/assets/images/hobbies/DSC_0830.webp" alt="A parking lot during a beautiful summer sunset." caption="A parking lot during a beautiful summer sunset in Tel Aviv, Israel, during a working trip to the AST SpaceMobile offices." %}
 
-{% include figure image_path="/assets/images/hobbies/DSC_0878.webp" alt="A man posing with Tel Aviv in the background during nightime." caption="Me posing with Tel Aviv in the background." %}
+{% include figure image_path="/assets/images/hobbies/DSC_0878.webp" alt="A man posing with Tel Aviv in the background during nighttime." caption="Me posing with Tel Aviv in the background." %}
 
 {% include figure image_path="/assets/images/hobbies/DSC_0896.webp" alt="A black and white picture of a cat sitting in the street." caption="A beautiful street cat in Tel Aviv." %}
 
@@ -55,6 +55,6 @@ After graduating from university, I used one of my first salaries to buy my firs
 
 {% include figure image_path="/assets/images/hobbies/DSC_0938.webp" alt="A panoramic view of the Mount of Olives from the Old City of Jerusalem, with the Dome of the Rock standing out." caption="A panoramic view of the Mount of Olives from the Old City of Jerusalem, with the Dome of the Rock standing out." %}
 
-{% include figure image_path="/assets/images/hobbies/DSC_0962.webp" alt="A grey and white cat climbing a tree" caption="My Michi (R.I.P.) in his favourite tree during a sunny autumm day in Fuentes, Argentina." %}
+{% include figure image_path="/assets/images/hobbies/DSC_0962.webp" alt="A grey and white cat climbing a tree" caption="My Michi (R.I.P.) in his favourite tree during a sunny autumn day in Fuentes, Argentina." %}
 
 {% include figure image_path="/assets/images/hobbies/DSC_1015.webp" alt="A man standing in a cornfield" caption="Me checking how the corn was growing (?) in some farm in the countryside of Fuentes, Argentina." %}

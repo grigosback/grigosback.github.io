@@ -31,7 +31,7 @@ index:
       - title: "My first years"
         url: /about/#my-first-years
       - title: "My university career"
-        url: /about/#my-university-career
+        url: /about/#the-beginning-of-my-engineering-career
   - title: About this webpage
     children:
       - title: "Its purpose"
@@ -55,7 +55,7 @@ index:
   - title: Blog entries
     children:
       - title: "Welcome to my new site"
-        url: /2025/10/08/welcome.html
+        url: /2026/07/06/welcome.html
 
   - title: Hobbies
     children:

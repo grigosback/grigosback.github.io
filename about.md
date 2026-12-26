@@ -18,11 +18,11 @@ gallery:
 If you are a recruiter, you can download the latest version of my CV from [here](/cv).
 
 ## My first years
-I'm **Lucas Grigolato**, I'm 35 years old and I'm from Argentina but currently (and, hopefully, permanently) living in The Netherlands. In 2020 I graduated from [Instituto Balseiro](https://www.ib.edu.ar/) as a Telecommunications Engineer, and I've been working as an Digital Design and Embedded Engineer specialized in telecommunications projects since then.
+I'm **Lucas Grigolato**, I'm 35 years old and I'm from Argentina but currently (and, hopefully, permanently) living in The Netherlands. In 2020 I graduated from [Instituto Balseiro](https://www.ib.edu.ar/) as a Telecommunications Engineer, and I've been working as a Digital Design and Embedded Engineer specialized in telecommunications projects since then.
 
 My passion for technology started as a kid. I remember being 5 or 6 years old and being completely fascinated by every device that had buttons and screens on it. But the inflection point in my life was when my mother made the great choice of buying our first desktop computer, the **Acer Aspire 3000**.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/KJZbYtMuU1I?si=nTzOuY3f9UwgbQFk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="KJZbYtMuU1I" %}
 
 I remember every hardware specification of that computer:
 - Pentium 1 - 133 MHz
@@ -39,7 +39,7 @@ We kept it for 12 years (1996-2008), and it helped me develop a very good intuit
 In some way, when I put my hands on the mouse and keyboard for the first time, my destiny became linked to engineering, and it didn't take too long for my mother to realize that I was going to study engineering in the future, even though that future was still 10 years away. What nobody knew at the moment, not even me, was which one of the wide spectrum of engineering careers I was going to pick.
 
 ## The beginning of my engineering career
-After finishing secondary school in 2008 at the technical school [Sagrada Familia](https://safacasilda.com/web2/) in Casilda, Santa Fe, I started my university studies at the [Universidad Nacional de Rosario](https://www.unr.edu.ar/) in 2009. When I had to decide which degree to pick I was torn between Electronic Engineering and Computer Science, and since I wasn't able to decide which one to start with, I decided to start with both (higher education is free/paid by taxes in national universities in Argentina).
+After finishing secondary school in 2008 at the technical school [Sagrada Familia](https://safacasilda.com/web2/) in Casilda, Santa Fe, I started my university studies at the [Universidad Nacional de Rosario](https://unr.edu.ar/) in 2009. When I had to decide which degree to pick I was torn between Electronic Engineering and Computer Science, and since I wasn't able to decide which one to start with, I decided to start with both (higher education is free/paid by taxes in national universities in Argentina).
 After 3 months attending classes in both programs and doing quite well in both of their first exams, I ended up dropping Computer Science and focusing on Electronic Engineering because I thought that it gave me a broader base of knowledge (and my classmates were cooler and had smaller egos).
 
 My first couple of years as an Electronic Engineering student went quite well and smoothly, but starting in 2011, due to financial issues in my family, I had to start working as an "errand boy" for people that lived in Casilda and had to run errands in Rosario (where I was living and attending university), in order to be able to pay for rent and food. Since this job consumed my whole morning, and since most of the classes were during the morning, I wasn't able to keep up with the pace of the degree, and I ended up slowing down my progress by a significant amount.
@@ -75,7 +75,7 @@ When the idea of creating this webpage came to my mind, I started thinking about
 - I wanted to be able to host it for free and avoid depending on any provider that could shut down anytime without notice (I already lost some great posts that were hosted in [Taringa!](https://taringa.net/)).
 - It had to have support for Markdown and $$\LaTeX$$ for math formulas.
 
-I didn't think something so magical existed. But after asking ChatGPT and talking to a friend, I found out that Jekyll was exactly what I was looking for, as it ticks all the boxes. And the best part is that it's open source and free to use, and with a great community behind. It also has the ability to easily run it locally or hosted for free on [GitHub Pages](https://pages.github.com/). Of course, this is not exactly "provider-free" as I put in the requirements, but in the remote case that GitHub doesn't exist anymore, I'll still have the source code locally and I'll be able to move it to another provider or host the entire website by myself.
+I didn't think something so magical existed. But after asking ChatGPT and talking to a friend, I found out that Jekyll was exactly what I was looking for, as it ticks all the boxes. And the best part is that it's open source and free to use, and with a great community behind it. It also has the ability to easily run it locally or hosted for free on [GitHub Pages](https://pages.github.com/). Of course, this is not exactly "provider-free" as I put in the requirements, but in the remote case that GitHub doesn't exist anymore, I'll still have the source code locally and I'll be able to move it to another provider or host the entire website by myself.
 
 Now that I had the tool, I needed to learn how to use it. After a quick investigation I found that there are a ton of pre-made templates that are available for free. So, after clicking "Next page" several times, I found one that I liked, and it's called ["Minimal Mistakes"](https://mmistakes.github.io/minimal-mistakes/), which kind of matches the name of the webpage.
 
@@ -84,13 +84,13 @@ Will I use AI for this webpage and the projects I will develop? Of course! But I
 
 Regarding the content of the webpage, I will illustrate my opinions about the use of AI in writing posts with an example.
 
-Since the release of ChatGPT, every post in LinkedIn looks exactly the same: walls of text, perfectly structured, with excellent grammar and punctuation, full of bullets and short sentences, with a lot of empty lines between paragraphs and full of emojis and these "em-dashes" that I don't even know how to insert using the keyboard, but that mysteriously started to populate the entire internet since 2023.
+Since the release of ChatGPT, every post on LinkedIn looks exactly the same: walls of text, perfectly structured, with excellent grammar and punctuation, full of bullets and short sentences, with a lot of empty lines between paragraphs and full of emojis and these "em-dashes" that I don't even know how to insert using the keyboard, but that mysteriously started to populate the entire internet since 2023.
 
 {% include gallery caption="Some typical LinkedIn posts written after 2023, extracted from the subreddit [r/LinkedInLunatics](https://www.reddit.com/r/LinkedInLunatics/)" %}
 
 I refuse the idea of writing posts that sound like a [clanker](https://starwars.fandom.com/wiki/Clanker), I want these posts to sound like me. But at the same time I don't want my lack of English knowledge to be an impediment in the process of transmitting my ideas, so I'll use AI to help me with the grammar and the structure of the sentences when I don't know how to express myself correctly.
 
-{% include figure image_path="/assets/images/about/clanker.webp" alt="A clanker, as shown for the first time in Start Wars Episode I: The Phantom Menace." caption="A clanker, as shown for the first time in Start Wars Episode I: The Phantom Menace." %}
+{% include figure image_path="/assets/images/about/clanker.webp" alt="A clanker, as shown for the first time in Star Wars Episode I: The Phantom Menace." caption="A clanker, as shown for the first time in Star Wars Episode I: The Phantom Menace." %}
 
 If I use it too much for development tasks, I'm afraid that I will end up not learning anything. Asking your favorite AI agent how to do something is a beautiful shortcut that saves you a lot of time thinking and allows you to focus on getting things to work, but in the end it's a bit similar to checking the solution to an exercise in a solution manual. And, at least for me, the only way to learn how to do something is to wrestle with problems, get frustrated while **doing things the wrong way** for long enough, and allow my brain to generate the necessary neural connections to install the new knowledge until I finally do it right.
 
