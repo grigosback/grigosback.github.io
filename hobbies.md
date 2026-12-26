@@ -12,27 +12,27 @@ The only problem was that the guitar was in terrible condition, it had very high
 But I used that guitar for five years, and it took me less than a year to learn how to play "Lago En El Cielo" reasonably well. After that, I was able to buy my first 12-string acoustic guitar, an Epiphone DR-212, and that guitar became my signature instrument, and an extension of my soul.
 I was able to participate in a few bands, mostly playing covers of Soda Stereo and Gustavo Cerati. I also created a YouTube channel with covers I've recorded from just a couple of weeks after getting my first guitar up until now. Here are a couple of them:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/d4X75ZRfmco?si=eMUJOYXt_2mthYK6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="d4X75ZRfmco" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZPvjRH9JOs8?si=a_2YSlJSskxjAjXH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="ZPvjRH9JOs8" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/YGokabXldyA?si=IajHPfG4MYnT0yJA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="YGokabXldyA" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/TV10MNeMaqQ?si=rdyGtxviq2J-YNuH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="TV10MNeMaqQ" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/noJEIoX7p2E?si=C_LyNmnTWueKEkJ9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="noJEIoX7p2E" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kzYGQeyFW20?si=LcIl3DXSyahZgujp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="kzYGQeyFW20" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kVFbrM7lQlc?si=nntheRFIn__utJGG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="kVFbrM7lQlc" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0Ho0OiC53Zg?si=mSPL8b57NnnpyH85" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="0Ho0OiC53Zg" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/WWH2l7OWvPE?si=_DDc1njnYCA2AcHz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="WWH2l7OWvPE" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Mf1jKunnHbI?si=_FtbToAvWHTc9wFs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="Mf1jKunnHbI" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/5u-7Kzz19hA?si=c5S6SKY-dBZuHl7I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="5u-7Kzz19hA" %}
 ⁣
 # Photography
 After graduating from university, I used one of my first salaries to buy my first camera, a Nikon D3500 that I still keep to this day. The only problem is that I underestimated how much time it takes to edit RAW photos in Lightroom, so I now have four years of accumulated pictures waiting to be edited. But here are some of the photos I’ve taken and edited so far:
