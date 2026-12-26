@@ -26,3 +26,13 @@ optimize-images:
 		rm "$$img"; \
 	done
 	@echo "✅ All images optimized and originals removed!"
+
+.PHONY: image-sizes
+
+# Record image dimensions so galleries and figures can lazy-load without the page jumping.
+# Run after adding images; an image that is not listed simply loads eagerly.
+image-sizes:
+	@find assets/images -type f -name '*.webp' | LC_ALL=C sort | while read -r img; do \
+		magick identify -format '"/%i": [%w, %h]\n' "$$img[0]" | sed 's/\[0\]"/"/'; \
+	done > _data/image_sizes.yml
+	@echo "✅ $$(wc -l < _data/image_sizes.yml) image sizes written to _data/image_sizes.yml"

@@ -11,4 +11,6 @@
   /* Pages with `classes: toc-shallow` only list the first two heading levels in the right-hand TOC
      (the theme always renders h1-h6 and has no per-page depth option) */
   .toc-shallow .toc__menu ul ul { display: none; }
+  /* On phones the theme gives gallery links no width, so lazy images would take no space until loaded */
+  @media (max-width: 37.49em) { figure > a { width: 100%; } }
 </style>

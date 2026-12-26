@@ -1,0 +1,14 @@
+{%- comment -%} Copy of the minimal-mistakes 4.28.0 include, plus lazy loading for images listed in _data/image_sizes.yml {%- endcomment -%}
+{%- assign image_src = include.image_path | relative_url -%}
+{%- assign size = site.data.image_sizes[image_src] -%}
+<figure class="{{ include.class }}">
+  {%- if include.popup -%}<a href="{{ include.image_path | relative_url }}" class="image-popup"{% if include.caption %} title="{{ include.caption | markdownify | strip_html }}"{% endif %}>{%- endif -%}
+  <img{% if size %} loading="lazy" width="{{ size[0] }}" height="{{ size[1] }}" style="height: auto"{% endif %} src="{{ include.image_path | relative_url }}"
+       alt="{% if include.alt %}{{ include.alt | escape_once }}{% endif %}">
+  {%- if include.popup -%}</a>{%- endif -%}
+  {%- if include.caption -%}
+    <figcaption>
+      {{ include.caption | markdownify | remove: "<p>" | remove: "</p>" }}
+    </figcaption>
+  {%- endif -%}
+</figure>

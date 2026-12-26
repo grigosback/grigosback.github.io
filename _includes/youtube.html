@@ -1,0 +1,5 @@
+{%- comment -%}
+  Lazy-loaded YouTube player. Usage: {% raw %}{% include youtube.html id="VIDEO_ID" %} or {% include youtube.html list="PLAYLIST_ID" %}{% endraw %}
+  "fitvidsignore" keeps the theme's FitVids.js from re-parenting the iframe, which makes every player load twice.
+{%- endcomment -%}
+<div class="responsive-video-container fitvidsignore"><iframe loading="lazy" src="https://www.youtube.com/embed{% if include.list %}?listType=playlist&amp;list={{ include.list }}{% else %}/{{ include.id }}{% endif %}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>

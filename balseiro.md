@@ -495,9 +495,9 @@ Básicamente lo que hay que traerse, aparte de la ropa de cada uno, son perchas,
 
 Finalmente, el 21 de julio, (después de andar a las corridas por haberme dado cuenta al llegar al aeropuerto que me olvidado una mochila con mi notebook y documentación en el departamento), me despedí de mi familia, me subí a un avión por primera vez en mi vida, salí de Rosario y me vine a Bariloche.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SG3NLjkWzgA?si=9eErgwKciQfWgiAz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="SG3NLjkWzgA" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kFnpMBWBbdI?si=KVa9AeTQiEo0mnqx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="kFnpMBWBbdI" %}
 ⁣
 # Parte 2
 ## Llegada al Instituto
@@ -525,7 +525,7 @@ En la guardia me esperó otro ingresante con el cual veníamos hablando de antes
 ### El pabellón 6
 Los 3 pabellones son bastantes parecidos en espacio, pero cada uno tiene sus particularidades. El pabellón Jorge Sábato es el último que se construyó, por ende es indiscutiblemente el más lindo de los 3, pero los ingresantes no tenemos derecho poder vivir ahí hasta que avancemos un poco en la carrera. Definir si es mejor el pabellón 6 o pabellón 4 va a depender de en cuál te toca vivir, generalmente el que vive en el 4 ama el 4 y viceversa (yo particularmente estoy muy cómodo en el 6). Ediliciamente hablando, tengo entendido que el 6 es un poco más nuevo que el 4, aunque no se nota tanto. A diferencia del 6, el 4 tiene una cocina más grande con un pequeño comedor anexado, además de una sala con sofás y una tele y otra sala con una mesa dónde siempre hay 4 o 5 viciando con League Of Legends. En cambio el 6 tiene una cocina más chica y un sólo espacio común con sillones y un televisor, el cual cumple el rol de "comedor". Por ende, generalmente al que le guste más la tranquilidad y el "silencio" va a preferir el 6, al que le guste más el quilombo (sin ser despectivo) prefiere el 4. Si un alumno no quiere vivir en el CAB y prefiere alquilarse algo afuera sólo o con otros alumnos puede hacerlo, para aquellos que vivan en los pabellones se les descuenta el 14% de la beca en concepto de estadía. Por cada habitación hay 2 alumnos y por cada pabellón hay en promedio 25 habitaciones. Una gran comodidad que tiene vivir en los pabellones es contar con un servicio de limpieza que actualmente pasa por las habitaciones entre 2 y 3 veces por semana, y una vez por semana ese mismo servicio se encarga de hacer cambios de sábanas y toallas. Les dejo este video que filmamos con Lautaro, mi compañero de cuarto, en nuestro segundo día de estadía:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/v7XhKFJmi7M?si=niFN9v8RpjcH5tRr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="v7XhKFJmi7M" %}
 ⁣
 {% include figure image_path="assets/images/balseiro/3A4.webp" alt="Sala común del Pabellón 6." caption="La salita común del Pabellón 6." %}
 
@@ -719,11 +719,11 @@ Un ejemplo de administración de tiempos lo tuvimos el 22/08 cuando varios de no
 
 {% include gallery id="gallery_16" caption="El primer muñeco de nieve creado por los Telecos IB17" %}
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/eyll8m224zg?si=l-zxmaLG5E_iBm9Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="eyll8m224zg" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2N9CVnh30DI?si=CylqRzaEm5pJKe_4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="2N9CVnh30DI" %}
 ⁣
-<iframe width="560" height="315" src="https://www.youtube.com/embed/446KyMOCZ68?si=ZLQVknBy2tZ9NiEq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="446KyMOCZ68" %}
 ⁣
 ### ¿Alcanza la plata?
 La plata alcanza para vivir con cierta comodidad. Actualmente la beca mensual es de $12609 y se deposita en una caja de ahorro del Banco Nación abierta por el instituto para cada alumno, de ese monto se descuenta un 14% para pagar la estadía en los pabellones y un 1% para el CEIB. En mi caso también se descuentan unos $1400 (creo) de cuota de la prepaga Medifé (ya que, para estar en el CAB, es obligatorio contar con una obra social) y unos $166 diarios para pagar las viandas del almuerzo y la cena de lunes a viernes. Después de todos estos descuentos me suele quedar un poco más de $6000, los cuales destino a compras en el supermercado, a la comida de los fines de semana y a distintas salidas. Esto no significa que la plata alcanza para ir a comer todas las noches a Manush, pero sin dudas nos permite vivir muy tranquilos.
@@ -753,11 +753,11 @@ Como varios chicos vinieron sin computadora, se organizó una compra grande de n
 
 - Si el salón de actos está vacío podés usar el escenario para grabar algún cover como este que hicimos con el Laucha:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/d4X75ZRfmco?si=WpoqWoW0WMIgxX0Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="d4X75ZRfmco" %}
 ⁣
 - Video promoción con el opening de Evangelion que hice como homenaje al cumplirse un año de este post.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/WfW3ln40M7A?si=7miMw5Zw_o70zKXu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="WfW3ln40M7A" %}
 ⁣
 ## Conclusiones finales
 Como todos los que ingresamos al Instituto Balseiro yo también estuve nervioso o con algunos miedos al pensar en qué me estaba metiendo. Después de 2 meses viviendo en el CAB la verdad que nunca me esperé encontrarme con un ambiente tan cómodo y amigable. Sin dudas es uno de los lugares más propicios que hay para estudiar. El hecho de estar cursando en el mismo lugar donde viven los alumnos y trabajan los docentes brinda muchísimas comodidades, como la de caminar un par de cuadras para llegar a la oficina de un profesor para que te explique algo, o cruzarte de pieza para que algún compañero te muestre cómo era un ejercicio. Ni hablemos del hecho de tener las aulas de clase a 50 metros.
@@ -766,15 +766,7 @@ Yo recomiendo a cualquiera que se le haya cruzado la idea de estudiar alguna car
 
 Como aporte final agrego este documental hecho por el equipo de Señal U que fue el más completo que vi hasta ahora sobre el IB:
 
-<iframe
-    width="560"
-    height="315"
-    src="https://www.youtube.com/embed?listType=playlist&list=PLzlUW_N40BOQ3Yu4KuJ9_MuVSqL7C_j9J"
-    title="YouTube video player"
-    frameborder="0"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowfullscreen>
-</iframe>
+{% include youtube.html list="PLzlUW_N40BOQ3Yu4KuJ9_MuVSqL7C_j9J" %}
 
 Pueden encontrar la playlist completa en [este link](https://www.youtube.com/playlist?list=PLzlUW_N40BOQ3Yu4KuJ9_MuVSqL7C_j9J).
 
@@ -787,18 +779,18 @@ Si llegaron hasta acá probablemente ya sepan que el 21 de diciembre de 2020, de
 
 Como anécdota, debido a la pandemia de COVID-19, mi defensa fue virtual, y la hice en mi casa por Zoom acompañado de mi familia y amigos. Así que lamentablemente no tuve la suerte de poder presentarla en el salón de actos frente a mis compañeros de carrera y profesores, pero me permitió invitar a personas muy especiales que no hubiesen podido asistir presencialmente si la defensa hubiese sido en Bariloche. Este fue el momento en el que me convertí en ingeniero:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jDErfiyAEQ0?si=BRJwmro21VqbzLKQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="jDErfiyAEQ0" %}
 ⁣
 Afortunadamente, en febrero de 2022, el Instituto nos ofreció la posibilidad de juntar nuestra graduación junto a la graduación de los alumnos que egresaban ese mismo año, así que pudimos tener nuestra revancha.
 
 {% include gallery id="gallery_20" caption="Algunas fotos de la ceremonia de graduación de egresados telecos 2020." %}
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Jw5YdLOvu0g?si=EkQOJg5cGIffCGeg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="Jw5YdLOvu0g" %}
 ⁣
 ## Colaboraciones con el departamento de comunicación y prensa del IB
 Gracias a la difusión de este post en su momento, desde el departamento de comunicación y prensa del IB me han tenido en cuenta a la hora de realizar algunas colaboraciones, como algunos videos y notas que dejo aquí abajo:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/loOhrHVHFgc?si=7-ohvpLP6RBI5YCp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{% include youtube.html id="loOhrHVHFgc" %}
 
 - [Entrevista a Lucas Grigolato y Laura Cruz - Ingreso al IB (Parte 1)](https://www.ib.edu.ar/entrevista-a-lucas-grigolato-y-laura-cruz-ingreso-al-ib-parte-1-si-pudiera-viajar-en-el-tiempo-me-diria-a-mi-mismo-que-lleve-un-reloj-al-examen-y-que-no-me-confie-con-que-el-aula-va-a-ten/)
 - [Entrevista a Lucas Grigolato y Laura Cruz - Ingreso al IB (Parte 2)](https://www.ib.edu.ar/entrevista-a-laura-cruz-y-lucas-grigolato-ingreso-al-ib-parte-2-la-pasion-con-la-que-cada-profesor-transmite-sus-conocimientos-es-inigualable/)
