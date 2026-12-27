@@ -777,7 +777,11 @@ Si llegaron hasta acá probablemente ya sepan que el 21 de diciembre de 2020, de
 
 {% include gallery id="gallery_19" caption="Agradecimientos de mi tesis de grado." %}
 
-Como anécdota, debido a la pandemia de COVID-19, mi defensa fue virtual, y la hice en mi casa por Zoom acompañado de mi familia y amigos. Así que lamentablemente no tuve la suerte de poder presentarla en el salón de actos frente a mis compañeros de carrera y profesores, pero me permitió invitar a personas muy especiales que no hubiesen podido asistir presencialmente si la defensa hubiese sido en Bariloche. Este fue el momento en el que me convertí en ingeniero:
+Como anécdota, debido a la pandemia de COVID-19, mi defensa fue virtual, y la hice en mi casa por Zoom acompañado de mi familia y amigos. Así que lamentablemente no tuve la suerte de poder presentarla en el salón de actos frente a mis compañeros de carrera y profesores, pero me permitió invitar a personas muy especiales que no hubiesen podido asistir presencialmente si la defensa hubiese sido en Bariloche. Acá les dejo el video completo de mi defensa de tesis para el que le interese:
+
+{% include youtube.html id="M9h7QghYMg4" %}
+
+Este fue el momento en el que me convertí en ingeniero:
 
 {% include youtube.html id="jDErfiyAEQ0" %}
 ⁣
